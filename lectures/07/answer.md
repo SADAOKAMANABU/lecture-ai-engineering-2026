@@ -86,6 +86,6 @@
 
 ## 片付け
 
-- 片付けの状況は提出後に実施予定。
-- `terraform destroy` の最後の行とstateバケット削除の結果は、実施後に記録する。
-
+- 片付けの状況は済。
+- `terraform plan -destroy -out=day7-destroy.tfplan` で36件の削除対象を確認し、保存した削除計画を適用した。最後の表示は `Apply complete! Resources: 0 added, 0 changed, 36 destroyed.`。
+- `delete-state-bucket.sh` でTerraformのstate用S3バケットを削除した（バケット名は省略）。
